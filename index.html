@@ -77,6 +77,25 @@
     }
   }
   </script>
+  <style>
+    @media (max-width: 760px) {
+      .header-mobile-actions .mobile-gift {
+        background: transparent;
+        color: var(--ink);
+        white-space: nowrap;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .header-inner { gap: 6px; }
+      .header-mobile-actions { gap: 5px; flex-shrink: 0; }
+      .header-mobile-actions .mobile-book {
+        padding-inline: 8px;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -89,6 +108,7 @@
 
       <div class="header-mobile-actions">
         <a class="mobile-book" href="https://app.acuityscheduling.com/schedule/f68aee7f" target="_blank" rel="noopener">Book now</a>
+        <a class="mobile-book mobile-gift" href="#gift-certificates">Gift Cards</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="sr-only">Open navigation</span>
           <span></span><span></span><span></span>
